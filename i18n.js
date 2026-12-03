@@ -41,6 +41,8 @@
     'Motion design para gastronomía': 'Motion design for food',
     'Pieza experimental de motion graphics inspirada en Eyes Without a Face: tipografía, ritmo y atmósfera llevados al límite.': 'Experimental motion graphics piece inspired by Eyes Without a Face: typography, rhythm and atmosphere pushed to the limit.',
     'Motion graphics y animación': 'Motion graphics and animation',
+    'Lyric video con tomas de los trailers de GTA VI: logo animado de intro, cortes al ritmo del bombo, letra palabra por palabra, color tipo Vice City y efectos de sonido sincronizados con cada toma. Hecho 100% con código en Remotion.': 'Lyric video built from the GTA VI trailers: animated logo intro, cuts on the kick drum, word-by-word lyrics, Vice City color grade and sound effects synced to every shot. Made 100% in code with Remotion.',
+    'Lyric video y edición rítmica': 'Lyric video and rhythmic editing',
 
     // About
     'Hola, soy': "Hi, I'm",
